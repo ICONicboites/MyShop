@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nico Rivera Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-title">Nico Rivera Shop</span>
+          <span class="brand-tag">Everyday Shop, elevated.</span>
+        </div>
+        <nav class="nav">
+          <button class="nav-btn" data-category="PC Parts">PC Parts</button>
+          <button class="nav-btn" data-category="Concert Tickets/Merch">
+            Concert Tickets/Merch
+          </button>
+          <button class="nav-btn is-active" data-category="Shoes">Shoes</button>
+          <button class="nav-btn" data-category="Game Items">Game Items</button>
+          <button class="nav-btn" data-category="Medicine">Medicine</button>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <section class="hero">
+          <div>
+            <p class="hero-kicker" id="hero-kicker">New season lineup</p>
+            <h1 id="hero-title">Nico Rivera Shop</h1>
+            <p class="hero-sub" id="hero-sub">
+              Curated sneaker drops and everyday essentials for every move you make.
+            </p>
+            <div class="hero-actions">
+              <button class="primary" id="hero-primary">Shop shoes</button>
+              <button class="ghost" id="hero-secondary">View lookbook</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span id="hero-feature-label">Featured drop</span>
+              <span class="price" id="hero-feature-price">$129</span>
+            </div>
+            <h3 id="hero-feature-title">CloudStep Runner</h3>
+            <p id="hero-feature-desc">
+              Breathable mesh. All-day comfort. Street-ready style.
+            </p>
+          </div>
+        </section>
+
+        <section class="catalog">
+          <div class="catalog-head">
+            <h2 id="catalog-title">Shoes</h2>
+            <p id="catalog-count">10 items</p>
+          </div>
+          <div class="commerce-panels">
+            <div class="cart-panel">
+              <div class="cart-summary">
+                <span class="cart-title">Cart</span>
+                <span class="cart-pill" id="cart-count">0 items</span>
+                <span class="cart-total" id="cart-total">$0</span>
+              </div>
+              <div class="cart-actions">
+                <span class="cart-status" id="cart-status">
+                  Add items to start your order.
+                </span>
+                <button class="primary" id="checkout-btn">Checkout</button>
+              </div>
+            </div>
+            <div class="order-panel">
+              <div class="order-summary">
+                <span class="cart-title">Order Now</span>
+                <span class="cart-pill" id="order-item">No item</span>
+                <span class="cart-total" id="order-price">$0</span>
+              </div>
+              <div class="cart-actions">
+                <span class="cart-status" id="order-status">
+                  Choose an item to order instantly.
+                </span>
+                <button class="ghost" id="order-btn">Place order</button>
+              </div>
+            </div>
+          </div>
+          <div id="product-grid" class="product-grid"></div>
+          <div id="empty-state" class="empty-state hidden">
+            <p>No products yet for this category.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
